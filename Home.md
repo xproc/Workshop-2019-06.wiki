@@ -12,6 +12,8 @@ We'll start Monday morning at 10:00. Meeting times and other practical arrangeme
 
 The detailed agenda will be discussed on a [separate page](https://github.com/xproc/Workshop-2019-06/wiki/agenda).
 
+See also: minutes from the previous meeting ([Tuesday](https://github.com/xproc/Workshop-2019-02/wiki/Meeting-minutes-Tuesday) & [Wednesday](https://github.com/xproc/Workshop-2019-02/wiki/Meeting-minutes-Wednesday))
+
 ## Attendees
 
 The workshop is open to everyone interested. Just put your name on the list below on or before Monday, 3 June.
