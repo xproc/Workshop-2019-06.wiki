@@ -1,4 +1,4 @@
-The next meeting of the **XProc next community group** will take place 10th-11th Junee, 2019 in London (United Kingdom).
+The next meeting of the **XProc next community group** will take place 10th-11th June, 2019 in London (United Kingdom).
 
 ## Venue
 
